@@ -23,6 +23,8 @@ With Python 3.9 or newer, run `python3 limit_test.py`. On Windows, use `py -3 li
 
 In [limit_test.py](limit_test.py), replace the body of `proposed` with `return 20 if limit is None else limit` and rerun the command. All three cases should pass across all three implementations.
 
+To find such a change in your own code, see our guide [How to compare the old and new version of an AI code change](https://join.cirvix.com/guides/compare-old-and-new-code). It has a short Node.js script for it.
+
 ## What the examples show
 
 These hand-written fixtures demonstrate how to reproduce a finding. They do not measure an AI model’s accuracy. The Cirvix reviewer is in development.
