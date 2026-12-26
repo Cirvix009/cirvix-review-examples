@@ -1,6 +1,6 @@
 # Cirvix code review examples
 
-[Try the search demo](https://cirvix.com/sample-pr?utm_source=github&utm_medium=repository&utm_campaign=search_race) · [Read the Python review](https://cirvix.com/python-defaults) · [Join early access](https://cirvix.com/#join)
+From [Cirvix](https://join.cirvix.com/), an AI code reviewer that runs your pull request before you merge it. It is not open yet: [join the waitlist](https://join.cirvix.com/). For something you can use today, see [cirvix-rules](https://github.com/Cirvix009/cirvix-rules), our open source security checks for pull requests.
 
 Two small changes pass ordinary tests and break a specific promise to the user. Both examples contain an intentional bug. Download this repository using **Code → Download ZIP**, extract it and open a terminal in the folder containing this README. No packages, credentials or network calls are needed after download.
 
